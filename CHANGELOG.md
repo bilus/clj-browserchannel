@@ -1,6 +1,10 @@
 # Changelog
 
-## bilus/clj-browserchannel-server 0.1.2 / bilus/clj-browserchannel-jetty-adapter 0.0.7
+## bilus/clj-browserchannel-server 0.1.3 / bilus/clj-browserchannel-jetty-adapter 0.0.7
+
+(0.1.2 was burned on Clojars by a partial-deploy failure - the version
+slot is taken; releases are immutable, so jumping to 0.1.3.)
+
 
 Fixes the `OutOfMemoryError` at `flush-buffer` (browserchannel.clj:439)
 that surfaced under sustained high-rate `send-string` / `send-map`
@@ -32,7 +36,7 @@ away).
 
 ### Adapter
 
-- Bumped server dependency from `0.1.0` to `0.1.2`.
+- Bumped server dependency from `0.1.0` to `0.1.3`.
 
 ### Tests
 
