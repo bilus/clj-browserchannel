@@ -28,7 +28,13 @@
    :session-timeout-interval 120 ;; seconds
    ;; after this number of bytes a
    ;; backchannel will always be closed
-   :data-threshold (* 10 1024) 
+   :data-threshold (* 10 1024)
+   ;; hard cap on per-session pending-buffer bytes (sum of all
+   ;; queued-but-not-yet-flushed message payloads). When a queue
+   ;; pushes the buffer past this, the session is closed with
+   ;; reason "Buffer overflow" - the client will reconnect with a
+   ;; fresh session rather than dragging the wedged buffer along.
+   :max-pending-bytes (* 1024 1024)
    })
 
 
@@ -424,7 +430,15 @@
                                                (send-off session-agent close nil "Timed out"))
                                              (:session-timeout-interval details))))))
   (queue-string [this string]
-                (update-in this [:array-buffer] queue string))
+                (let [next (update-in this [:array-buffer] queue string)
+                      cap (:max-pending-bytes details)]
+                  (if (and cap (> (outstanding-bytes (:array-buffer next)) cap))
+                    ;; Buffer cap exceeded - close the session rather than
+                    ;; let it grow without bound. The client will reconnect
+                    ;; with a fresh session; the existing :close listener
+                    ;; receives reason "Buffer overflow".
+                    (close next nil "Buffer overflow")
+                    next)))
   (acknowledge-arrays [this array-id]
     (let [array-id (Long/parseLong array-id)]
       (update-in this [:array-buffer] acknowledge-id array-id)))
@@ -504,7 +518,8 @@
                    :app-version app-version
                    :heartbeat-interval (:keep-alive-interval options)
                    :session-timeout-interval (:session-timeout-interval options)
-                   :data-threshold (:data-threshold options)}
+                   :data-threshold (:data-threshold options)
+                   :max-pending-bytes (:max-pending-bytes options)}
           session (-> (Session. id
                                 details
                                 nil ;; backchannel
