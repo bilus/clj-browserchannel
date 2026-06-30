@@ -459,9 +459,14 @@
                         ;; this sending of data keeps the connection alive
                         ;; make a new heartbeat
                         (refresh-heartbeat this))
-                      (catch Exception e
-                        ;; when write failed
-                        ;; non delivered arrays are still in buffer
+                      (catch Throwable t
+                        ;; when write failed (or threw an Error such
+                        ;; as OutOfMemoryError while materialising a
+                        ;; single message) - non delivered arrays are
+                        ;; still in buffer, but the back-channel is
+                        ;; broken and must be cleared so the agent
+                        ;; doesn't re-fire the same failure on every
+                        ;; reconnect.
                         (clear-back-channel this)
                         ))
                     this ;; do nothing if buffer is empty
