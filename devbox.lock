@@ -1,0 +1,149 @@
+{
+  "lockfile_version": "1",
+  "packages": {
+    "clojure@1.11.3": {
+      "last_modified": "2024-07-31T08:48:38Z",
+      "resolved": "github:NixOS/nixpkgs/c3392ad349a5227f4a3464dce87bcc5046692fce#clojure",
+      "source": "devbox-search",
+      "version": "1.11.3.1463",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/616hyb0vsxf06yzjpjkj5sr49qbksk0v-clojure-1.11.3.1463",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/616hyb0vsxf06yzjpjkj5sr49qbksk0v-clojure-1.11.3.1463"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/f8i6bp0rs5wzz29gr542330a44aw9rys-clojure-1.11.3.1463",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/f8i6bp0rs5wzz29gr542330a44aw9rys-clojure-1.11.3.1463"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/wzpc8ai9r10gh76lsql6k6zaa4aa3xb6-clojure-1.11.3.1463",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/wzpc8ai9r10gh76lsql6k6zaa4aa3xb6-clojure-1.11.3.1463"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/v6fsg8844s6gg2gcn6a7wad3d0fmks4a-clojure-1.11.3.1463",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/v6fsg8844s6gg2gcn6a7wad3d0fmks4a-clojure-1.11.3.1463"
+        }
+      }
+    },
+    "github:NixOS/nixpkgs/nixpkgs-unstable": {
+      "last_modified": "2026-06-23T00:43:55Z",
+      "resolved": "github:NixOS/nixpkgs/89570f24e97e614aa34aa9ab1c927b6578a43775?lastModified=1782175435&narHash=sha256-EMzXKmnOtBQ2MnvpiNOm7E%2BkOMvdPrIKaeg52Tip2Uk%3D"
+    },
+    "jdk@8": {
+      "last_modified": "2025-10-22T20:59:19Z",
+      "resolved": "github:NixOS/nixpkgs/01b6809f7f9d1183a2b3e081f0a1e6f8f415cb09#jdk8",
+      "source": "devbox-search",
+      "version": "8u462-b08",
+      "systems": {
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/idp53w87pn9034h0b68awnlc9shivzhk-openjdk-8u462-b08",
+              "default": true
+            },
+            {
+              "name": "debug",
+              "path": "/nix/store/rhcz737cn17p57wh0wk4yqymw6zq47hp-openjdk-8u462-b08-debug"
+            },
+            {
+              "name": "jre",
+              "path": "/nix/store/74j8f70zx32avncnv4sv6qm8azmhff97-openjdk-8u462-b08-jre"
+            }
+          ],
+          "store_path": "/nix/store/idp53w87pn9034h0b68awnlc9shivzhk-openjdk-8u462-b08"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/g0vld0dg3dn5666ysjlh8i38qfhx2ndq-openjdk-8u462-b08",
+              "default": true
+            },
+            {
+              "name": "debug",
+              "path": "/nix/store/wb839j89598cdl5ygqqh9r9lgcbcivgm-openjdk-8u462-b08-debug"
+            },
+            {
+              "name": "jre",
+              "path": "/nix/store/py8pqmb01c1qs5779b7lf8r9wrnf0mgb-openjdk-8u462-b08-jre"
+            }
+          ],
+          "store_path": "/nix/store/g0vld0dg3dn5666ysjlh8i38qfhx2ndq-openjdk-8u462-b08"
+        }
+      }
+    },
+    "leiningen@2.12.0": {
+      "last_modified": "2026-06-27T07:37:20Z",
+      "resolved": "github:NixOS/nixpkgs/3d46470bb3030020f7e1361f33514854f5bfa86d#leiningen",
+      "source": "devbox-search",
+      "version": "2.12.0",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/zh1p6ma6386j9gsvmi3f5nbxbldn3r6q-leiningen-2.12.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/zh1p6ma6386j9gsvmi3f5nbxbldn3r6q-leiningen-2.12.0"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/zkfngbsc46zp57mbzfpdfd1b2x0yrr1q-leiningen-2.12.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/zkfngbsc46zp57mbzfpdfd1b2x0yrr1q-leiningen-2.12.0"
+        },
+        "x86_64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/9vygs5wgjnifg8xcxsj19ql7bac7n8cs-leiningen-2.12.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/9vygs5wgjnifg8xcxsj19ql7bac7n8cs-leiningen-2.12.0"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/a073cz3z4kswkry569nqzzvnxp33cbbh-leiningen-2.12.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/a073cz3z4kswkry569nqzzvnxp33cbbh-leiningen-2.12.0"
+        }
+      }
+    }
+  }
+}

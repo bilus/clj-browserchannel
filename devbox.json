@@ -1,0 +1,15 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.17.5/.schema/devbox.schema.json",
+  "packages": [
+    "jdk@8",
+    "clojure@1.11.3",
+    "leiningen@2.12.0"
+  ],
+  "shell": {
+    "scripts": {
+      "test": [
+        "cd clj-browserchannel-server && lein test"
+      ]
+    }
+  }
+}
