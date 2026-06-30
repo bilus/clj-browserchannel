@@ -1,4 +1,4 @@
-(defproject bilus/clj-browserchannel-server "0.1.1"
+(defproject bilus/clj-browserchannel-server "0.1.2"
   :description "BrowserChannel server implementation in Clojure"
   :dependencies [[ring/ring-core "1.3.1"]
                  [org.clojure/data.json "0.2.5"]]
